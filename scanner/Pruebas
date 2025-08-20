@@ -1,0 +1,625 @@
+pagina con las pruebas que fuimos haciendo para ver los resultados obtenidos :)
+
+
+inicio
+  leer(a);
+  bb := a + 3;
+  cc := bb + 31;
+  dd := 321 + 432;
+  escribir(cc, dd);
+fin
+
+
+mmc < test_ok
+4->inicioleer
+6->inicioleer(
+4->inicioleer(a
+7->inicioleer(a)
+8->inicioleer(a);
+11->inicioleer(a);bb:a+
+5->inicioleer(a);bb:a+3
+8->inicioleer(a);bb:a+3;
+11->inicioleer(a);bb:a+3;cc:bb+
+5->inicioleer(a);bb:a+3;cc:bb+31
+8->inicioleer(a);bb:a+3;cc:bb+31;
+11->inicioleer(a);bb:a+3;cc:bb+31;dd:321+
+5->inicioleer(a);bb:a+3;cc:bb+31;dd:321+432
+8->inicioleer(a);bb:a+3;cc:bb+31;dd:321+432;
+4->inicioleer(a);bb:a+3;cc:bb+31;dd:321+432;escribir
+6->inicioleer(a);bb:a+3;cc:bb+31;dd:321+432;escribir(
+4->inicioleer(a);bb:a+3;cc:bb+31;dd:321+432;escribir(cc       
+9->inicioleer(a);bb:a+3;cc:bb+31;dd:321+432;escribir(cc,      
+4->inicioleer(a);bb:a+3;cc:bb+31;dd:321+432;escribir(cc,dd    
+7->inicioleer(a);bb:a+3;cc:bb+31;dd:321+432;escribir(cc,dd)   
+8->inicioleer(a);bb:a+3;cc:bb+31;dd:321+432;escribir(cc,dd); 
+
+
+--mmc < test_error
+-1->1iciole
+4->1icioleer
+6->1icioleer(
+4->1icioleer(a
+7->1icioleer(a)
+8->1icioleer(a);
+-1->1icioleer(a);
+11->1icioleer(a);:a+
+5->1icioleer(a);:a+3
+8->1icioleer(a);:a+3;
+4->1icioleer(a);:a+3;escribir
+6->1icioleer(a);:a+3;escribir(
+4->1icioleer(a);:a+3;escribir(a
+9->1icioleer(a);:a+3;escribir(a,
+4->1icioleer(a);:a+3;escribir(a,dd
+7->1icioleer(a);:a+3;escribir(a,dd)
+8->1icioleer(a);:a+3;escribir(a,dd);
+-1->1icioleer(a);:a+3;escribir(a,dd);f
+
+
+1nicio
+  le_er(a);
+  @ := a + 3;
+  escribir(a, dd);
+f"n
+
+
+
+
+
+
+
+inicio
+  leer(a);
+  bb := a + 3;
+  cc := bb + 31;
+  dd := 321 + 432;
+  escribir(cc, dd);
+fin
+        // faltan los =
+gcc -c main.c
+gcc -o mmc main.o scanner.c
+mmc < test_ok
+4->inicio
+4->leer
+6->(
+4->a
+7->)
+8->;
+4->bb
+4->:a
+11->+
+5->3
+8->;
+4->cc
+4->:bb
+11->+
+5->31
+8->;
+4->dd
+11->:321+       // + despues de digitos corregir
+5->432
+8->;
+4->escribir
+6->(
+4->cc
+9->,
+4->dd
+7->)
+8->;
+4->fin
+
+mmc < test_error
+4->1icio
+-1->le
+4->er
+6->(
+4->a
+7->)
+8->;
+-1->
+4->:a
+11->+
+5->3
+8->;
+4->escribir
+6->(
+4->a
+9->,
+4->dd
+7->)
+8->;
+-1->f
+4->n
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mmc < test_ok
+4->inicio
+4->leer
+6->(
+4->a
+7->)
+8->;
+4->bb
+4->:a
+11->+
+5->3
+8->;
+4->cc
+4->:bb
+11->+
+5->31
+8->;
+4->dd
+11->:321+
+5->432
+8->;
+4->escribir
+6->(
+4->cc
+9->,
+4->dd
+7->)
+8->;
+4->fin
+
+
+mmc < test_error
+4->1icio
+-1->le
+4->er
+6->(
+4->a
+7->)
+8->;
+-1->
+4->:a
+11->+
+5->3
+8->;
+4->escribir
+6->(
+4->a
+9->,
+4->dd
+7->)
+8->;
+-1->f
+4->n
+
+
+
+
+
+
+
+
+
+
+gcc -c main.c
+gcc -o mmc main.o scanner.c
+mmc < test_ok
+4->inicio
+4->leer
+6->(
+4->a
+7->)
+8->;
+4->bb
+4->:a
+11->+
+5->3
+8->;
+4->cc
+4->:bb
+11->+
+5->31
+8->;
+4->dd
+11->:321+
+5->432
+8->;
+4->escribir
+6->(
+4->cc
+9->,
+4->dd
+7->)
+8->;
+4->fin
+
+
+mmc < test_error
+4->1icio
+-1->le
+4->er
+6->(
+4->a
+7->)
+8->;
+-1->
+4->:a
+11->+
+5->3
+8->;
+4->escribir
+6->(
+4->a
+9->,
+4->dd
+7->)
+8->;
+-1->f
+4->n
+
+
+
+
+
+
+
+
+
+gcc -c main.c
+gcc -o mmc main.o scanner.c
+mmc < test_ok
+4->inicio
+4->leer
+6->(
+4->a
+7->)
+8->;
+4->bb
+10->:=
+4->a
+11->+
+5->3
+8->;
+4->cc
+10->:=
+4->bb
+11->+
+5->31
+8->;
+4->dd
+10->:=
+11->321+
+5->432
+8->;
+4->escribir
+6->(
+4->cc
+9->,
+4->dd
+7->)
+8->;
+4->fin
+mmc < test_error
+4->1icio
+-1->le
+4->er
+6->(
+4->a
+7->)
+8->;
+-1->
+10->:=
+4->a
+11->+
+5->3
+8->;
+4->escribir
+6->(
+4->a
+9->,
+4->dd
+7->)
+8->;
+-1->f
+4->n
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mmc < test_ok
+4->inicio <- palabra reservada
+4->leer
+6->(
+4->a
+7->)
+8->;
+4->bb
+10->:=
+4->a
+11->+
+5->3
+8->;
+4->cc
+10->:=
+4->bb
+11->+
+5->31
+8->;
+4->dd
+10->:=
+5->321
+11->+
+5->432
+8->;
+4->escribir
+6->(
+4->cc
+9->,
+4->dd
+7->)
+8->;
+4->fin
+
+
+mmc < test_error
+4->1icio              ¿n? ¿donde esta mi n ?
+-1->le
+4->er
+6->(
+4->a
+7->)
+8->;
+-1->
+10->:=
+4->a
+11->+
+5->3
+8->;
+4->escribir
+6->(
+4->a
+9->,
+4->dd
+7->)
+8->;
+-1->f
+4->n
+
+mmc < test_error
+11->1n
+4->icio
+-1->le
+4->er
+6->(
+4->a
+7->)
+8->;
+-1->
+10->:=
+4->a
+11->+
+5->3
+8->;
+4->escribir
+6->(
+4->a
+9->,
+4->dd
+7->)
+8->;
+-1->f
+4->n
+
+-1-> le_
+-1-> le_er
+-1-> le
+-1-> _
+
+
+1nicio
+  le_er(a);
+  @ := a + 3;
+  escribir(a, dd);
+f"n
+
+opcion 1:
+-1->le_er(a)"espacio"    
+
+opcion 2:
+-1->le_er  
+7->(
+4->a
+6->)
+
+le_er(a_asd)
+
+-1->le_er
+
+
+
+mmc < test_error
+-1->1nicio
+4->le_r
+6->(
+4->a
+7->)
+8->;
+10->@:=
+4->a
+11->+
+5->3
+8->;
+4->escribir
+6->(
+4->a
+9->,
+4->dd
+7->)
+8->;
+
+
+
+
+
+
+
+
+
+
+inicio
+  leer(a);
+  bb := a + 3;
+  cc := bb + 31;
+  dd := 321 + 432;
+  escribir(cc, dd);
+fin
+
+mmc < test_ok
+4->inicio
+4->leer
+6->(
+4->a
+7->)
+8->;
+4->bb
+10->:=
+4->a
+11->+
+5->3
+8->;
+4->cc
+10->:=
+4->bb
+11->+
+5->31
+8->;
+4->dd
+10->:=
+Error: Entrada no valida en linea 1, columna 0
+-1->321
+11->+
+5->432
+8->;
+4->escribir
+6->(
+4->cc
+9->,
+4->dd
+7->)
+8->;
+4->fin
+
+
+
+mmc < test_error
+Error: Entrada no valida en linea 1, columna 0
+-1->1nicio
+Error: Entrada no valida en linea 1, columna 0
+-1->le_er
+6->(
+4->a
+7->)
+8->;
+Error: Entrada no valida en linea 1, columna 0
+-1->@
+10->:=
+4->a
+11->+
+5->3
+8->;
+4->escribir
+6->(
+4->a
+9->,
+4->dd
+7->)
+8->;
+Error: Entrada no valida en linea 1, columna 0
+-1->f"n
+
+
+
+$ ./mmc < test_error
+1 <- CONSTANTE
+nicio <- IDENTIFICADOR
+Error: Entrada no valida en línea 2
+le_er <- ERROR
+( <- PARENTESIS IZQUIERDO
+a <- IDENTIFICADOR
+) <- PARENTESIS DERECHO
+; <- PUNTO Y COMA
+Error: Entrada no valida en línea 3
+@ <- ERROR
+:= <- OPERADOR DE ASIGNACION
+a <- IDENTIFICADOR
++ <- OPERADOR SUMA
+3 <- CONSTANTE
+; <- PUNTO Y COMA
+escribir <- PALABRA RESERVADA
+( <- PARENTESIS IZQUIERDO
+a <- IDENTIFICADOR
+, <- COMA
+dd <- IDENTIFICADOR
+) <- PARENTESIS DERECHO
+; <- PUNTO Y COMA
+Error: Entrada no valida en línea 5
+f"n <- ERROR
+, <- COMA
+tipoDeToken <- IDENTIFICADOR
+( <- PARENTESIS IZQUIERDO
+t <- IDENTIFICADOR
+) <- PARENTESIS DERECHO
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
